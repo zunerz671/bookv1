@@ -7,4 +7,14 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  get "/lessons" => "lessons#index"
+
+  get "/lessons/:id" => "lessons#show"
+
+  post "/lessons" => "lessons#create"
+
+  patch "/lessons/:id" => "lessons#update"
+
+  delete "/lessons/:id" => "lessons#destroy"
 end
